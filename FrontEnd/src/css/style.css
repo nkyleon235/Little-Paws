@@ -1,0 +1,23 @@
+/* Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap');
+
+/* Color palette */
+:root {
+    --cream: #FFF8EA;
+    --orange: #C98243;
+    --gold: #EBC77C;
+    --wine: #4C0225;
+    --green: #012F29;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: var(--cream);
+    color: var(--wine);
+    font-family: 'Nunito', sans-serif;
+}

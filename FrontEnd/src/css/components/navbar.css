@@ -1,0 +1,90 @@
+/* ***** Navbar ***** */
+
+.navbar {
+    background-color: var(--orange);
+
+    padding: 16px 40px;
+
+    display: flex;
+
+    position: relative;
+
+    align-items: center;
+    justify-content: space-between;
+}
+
+/* ***** Logo ***** */
+
+.navbar-logo h2 {
+    color: var(--wine);
+
+    margin: 0;
+}
+
+/* ***** Actions ***** */
+
+.navbar-action {
+    display: flex;
+    flex-direction: row;
+
+    align-items: center;
+
+    gap: 20px;
+}
+
+/* ***** Buttons ***** */
+
+.navbar-button {
+    background: none;
+    color: var(--cream);
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    border: none;
+
+    transition: color 0.3s ease;
+}
+
+.navbar-button:hover {
+    color: var(--wine);
+}
+
+.navbar-button svg {
+    width: 24px;
+    height: 24px;
+
+    stroke-width: 2;
+}
+
+/* ***** Search ***** */
+
+.search-container {
+    background-color: var(--cream);
+
+    padding: 12px;
+
+    border-radius: 12px;
+
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+.search-input {
+    background-color: var(--cream);
+    color: var(--wine);
+
+    padding: 10px 14px;
+
+    border: none;
+    border-radius: 20px;
+
+    outline: none;
+}
+
+.search-input::placeholder {
+    color: var(--wine);
+
+    opacity: 0.6;
+}

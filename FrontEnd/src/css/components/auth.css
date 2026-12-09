@@ -1,0 +1,136 @@
+/* ***** Container ***** */
+
+.container {
+    background-color: var(--gold);
+
+    min-height: 100vh;
+    padding: 20px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.card {
+    background-color: var(--cream);
+
+    width: 100%;
+    max-width: 400px;
+
+    padding: 35px;
+    border-radius: 25px;
+
+    display: flex;
+    flex-direction: column;
+}
+
+/* ***** Text ***** */
+
+.text {
+    display: flex;
+    flex-direction: column;
+
+    align-items: center;
+    text-align: center;
+}
+
+.text h1 {
+    font-size: 2.5rem;
+    font-weight: 800;
+}
+
+/* ***** Form ***** */
+
+.form {
+    width: 100%;
+    margin-top: 30px;
+
+    display: flex;
+    flex-direction: column;
+
+    gap: 18px;
+}
+
+.space {
+    display: flex;
+    flex-direction: column;
+
+    text-align: left;
+
+    gap: 7px;
+}
+
+.space label {
+    font-weight: 700;
+    font-size: 0.9rem;
+}
+
+.space input {
+    background-color: rgba(0, 0, 0, 0.1);
+
+    width: 100%;
+    padding: 12px;
+
+    border: 1.5px solid var(--gold);
+    border-radius: 10px;
+
+    font-size: 0.95rem;
+    outline: none;
+}
+
+.space input:focus {
+    border-color: var(--orange);
+}
+
+/* ***** Form Button ***** */
+
+.form button,
+.button a {
+    background-color: var(--orange);
+    color: var(--cream);
+
+    padding: 12px;
+
+    border: none;
+    border-radius: 30px;
+
+    font-size: 1rem;
+    font-weight: 700;
+
+    transition: all 0.8s ease;
+}
+
+.form button:hover,
+.button a:hover {
+    background-color: var(--wine);
+}
+
+/* ***** Divider ***** */
+
+.divider {
+    width: 100%;
+
+    margin-top: 20px;
+
+    border: none;
+    border-top: 1px solid var(--gold);
+}
+
+/* ***** Footer ***** */
+
+.footer {
+    margin: 0;
+    padding-top: 15px;
+
+    text-align: center;
+
+    font-size: 0.9rem;
+}
+
+.footer a {
+    margin-left: 5px;
+
+    font-weight: 800;
+    
+    text-decoration: none;
+}

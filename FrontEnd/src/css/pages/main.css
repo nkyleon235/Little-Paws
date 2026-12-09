@@ -1,0 +1,43 @@
+/* ***** Header ***** */
+
+.main-header {
+    margin-bottom: 35px;
+
+    text-align: center;
+}
+
+.main-header h1 {
+    color: var(--wine);
+
+    margin-bottom: 10px;
+
+    font-size: 2rem;
+}
+
+.main-header p {
+    color: var(--cream);
+
+    max-width: 600px;
+    
+    margin: 0 auto;
+
+    font-size: 1rem;
+}
+
+/* ***** Cat Filters ***** */
+
+.cat-fliters {
+    background-color: var(--cream);
+
+    margin-bottom: 30px;
+    padding: 20px;
+
+    border-radius: 16px;
+}
+
+/* ***** Cat List ***** */
+
+.cat-list {
+    display: grid;
+    
+}

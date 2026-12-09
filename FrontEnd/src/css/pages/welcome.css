@@ -1,0 +1,51 @@
+.welcome-card {
+    min-height: 500px;
+}
+
+/* ***** Text ***** */
+
+.text {
+    min-height: 330px;
+}
+
+.text h2 {
+    color: var(--orange);
+
+    font-size: 1.2rem;
+    font-weight: 600;
+}
+
+.text p {
+    color: var(--green);
+
+    font-size: 1rem;
+}
+
+/* ***** Button ***** */
+
+.button {    
+    width: 100%;
+    margin-top: auto;
+
+    display: flex;
+    flex-direction: column;
+
+    gap: 12px;
+}
+
+.button a {
+    text-align: center;
+    text-decoration: none;
+}
+
+.button a:last-child {
+    background-color: transparent;
+    color: var(--wine);
+    
+    border: 2px solid var(--orange);
+}
+
+.button a:last-child:hover {
+    background-color: var(--wine);
+    color: var(--cream);
+}

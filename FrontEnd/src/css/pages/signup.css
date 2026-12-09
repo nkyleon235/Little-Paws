@@ -1,0 +1,16 @@
+.signup-card {
+    min-height: 550px;
+}
+
+/* ***** Text ***** */
+
+.text {
+    min-height: 80px;
+}
+
+/* ***** Form ***** */
+
+.form {
+    margin-top: 20px;
+    gap: 14px;
+}

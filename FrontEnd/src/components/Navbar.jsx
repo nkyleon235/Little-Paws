@@ -1,0 +1,41 @@
+import {Search, UserRound, X} from 'lucide-react'
+import '../css/components/navbar.css'
+import { useState } from 'react'
+
+function Navbar() {
+    const [showSearch, setShowSearch] = useState(false)
+
+    return (
+        <nav className='navbar'>
+            <div className='navbar-logo'>
+                <h2>Little Paws</h2>
+            </div>
+
+            <div className='navbar-action'>
+                {showSearch && (
+                    <div className='search-container'>
+                        <input
+                            type='text'
+                            placeholder='Buscar...'
+                            className='search-input'                    
+                        />
+                    </div>   
+                )}
+
+                <button 
+                    className='navbar-button' 
+                    aria-label='Buscar'
+                    onClick={() => setShowSearch(!showSearch)}
+                >
+                    {showSearch ? <X /> : <Search />}
+                </button>
+
+                <button className='navbar-button' aria-label='Mi perfil'>
+                    <UserRound />
+                </button>
+            </div>
+        </nav>
+    )
+}
+
+export default Navbar
