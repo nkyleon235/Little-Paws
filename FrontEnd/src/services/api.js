@@ -26,6 +26,11 @@ export const loginUser = async (email, password) => {
     );
   }
 
+  localStorage.setItem(
+    "user",
+    JSON.stringify(data.user)
+  );
+
   return data;
 };
 
