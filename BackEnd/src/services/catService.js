@@ -135,6 +135,7 @@ const updateCat = async (
     return result.rows[0];
 };
 
+// Eliminar un gatito
 const deleteCat = async (id) => {
     const query = `
         DELETE FROM cats

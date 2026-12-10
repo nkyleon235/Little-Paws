@@ -2,7 +2,7 @@ const pool = require("../config/database");
 const bcrypt = require("bcrypt");
 
 const createDemoUser = async () => {
-    const email = "demo@gmal.com";
+    const email = "demo@gmail.com";
     const password = "Demo1234!";
 
     const existingUser = await pool.query(
