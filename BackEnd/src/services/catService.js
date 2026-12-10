@@ -1,3 +1,4 @@
+const { query } = require("../app");
 const pool = require("../config/database");
 
 // Obtener todos los gatitos disponibles
@@ -62,7 +63,6 @@ const createCat = async (
 ) => {
     const query = `
         INSERT INTO cats (
-            id,
             name,
             age,
             sex,
@@ -70,7 +70,7 @@ const createCat = async (
             color,
             description,
             personality,
-            image_url,
+            image_url
         )
         VALUES ($1, $2, $3, $4, $5, $6, $7, $8)
         RETURNING *
@@ -90,8 +90,67 @@ const createCat = async (
     return result.rows[0];
 };
 
+// Actualizar un gatito
+const updateCat = async (
+    id,
+    name,
+    age,
+    sex,
+    breed,
+    color,
+    description,
+    personality,
+    image_url,
+    status
+) => {
+    const query = `
+        UPDATE cats
+        SET
+            name = $1,
+            age = $2,
+            sex = $3,
+            breed = $4,
+            color = $5,
+            description = $6,
+            personality = $7,
+            image_url = $8,
+            status = $9
+        WHERE id = $10
+        RETURNING *
+    `;
+
+    const result = await pool.query(query, [
+        name,
+        age,
+        sex,
+        breed,
+        color,
+        description,
+        personality,
+        image_url,
+        status,
+        id
+    ]);
+
+    return result.rows[0];
+};
+
+const deleteCat = async (id) => {
+    const query = `
+        DELETE FROM cats
+        WHERE id = $1
+        RETURNING *
+    `;
+
+    const result = await pool.query(query, [id]);
+
+    return result.rows[0];
+};
+
 module.exports = {
     getAllCats,
     getCatById,
     createCat,
+    updateCat,
+    deleteCat
 };
