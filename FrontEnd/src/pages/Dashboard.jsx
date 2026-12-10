@@ -1,5 +1,5 @@
 import Navbar from '../components/Navbar'
-import '../css/pages/main.css'
+import '../css/pages/dashboard.css'
 
 function MainPage() {
     return (

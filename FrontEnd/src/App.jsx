@@ -3,7 +3,7 @@ import { Routes, Route } from "react-router"
 import Welcome from "./pages/Welcome"
 import Login from "./pages/Login"
 import Signup from "./pages/Signup"
-import MainPage from "./pages/MainPage"
+import MainPage from "./pages/Dashboard"
 
 function App() {
 
