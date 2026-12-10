@@ -1,10 +1,6 @@
 import CatCard from "./CatCard";
 
-const cats = [
-   
-]
-
-function CatList() {
+function CatList({ cats }) {
     return(
         <div className="cat-list">
             {cats.map(cat => (

@@ -1,6 +1,7 @@
 import {Search, UserRound, X} from 'lucide-react'
-import '../css/components/navbar.css'
 import { useState } from 'react'
+
+import '../css/components/navbar.css'
 
 function Navbar() {
     const [showSearch, setShowSearch] = useState(false)

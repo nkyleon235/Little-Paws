@@ -1,14 +1,33 @@
 import { Heart } from 'lucide-react'
+
+import { useNavigate } from 'react-router'
+import { useState } from 'react'
+
 import '../../css/components/catcard.css'
+import '../../css/components/catlist.css'
 
-function CatCard({cat}) {
+function CatCard({ cat }) {
+
+    const navigate = useNavigate()
+
+    const [isFavorite, setIsFavorite] = useState(false)
+
     return (
-        <section>
+        <section className='cat-card'>
             <div className='catcard-img'>
-                <img src={cat.image_url} alt={cat.name}/>
+                <img 
+                    src={cat.image_url} 
+                    alt={cat.name}
+                />
 
-                <button className='fav-button' aria-label='Agregar a favoritos'>
-                    <Heart/>
+                <button 
+                    className={`fav-button ${isFavorite ? 'active' : ''}`}
+                    aria-label={isFavorite ? 'Quitar de favoritos' : 'Agregar a favoritos'}
+                    onClick={() => setIsFavorite(!isFavorite)}
+                >
+                    <Heart
+                        fill={isFavorite ? 'currentColor' : 'none'}
+                    />
                 </button>
             </div>
 
@@ -23,8 +42,11 @@ function CatCard({cat}) {
 
                 <p>{cat.description}</p>
 
-                <button className='details-button'>
-                    Ver detalles
+                <button 
+                    className='details-button'
+                    onClick={() => navigate(`/cats/${cat.id}`)}
+                >
+                    Ver más
                 </button>
             </div>
         </section>

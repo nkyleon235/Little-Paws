@@ -35,7 +35,6 @@ export const loginUser = async (email, password) => {
   return data;
 };
 
-
 export const registerUser = async (name, email, password) => {
   
   const response = await fetch(
@@ -64,4 +63,19 @@ export const registerUser = async (name, email, password) => {
   }
 
   return data;
+};
+
+export const getCats = async () => {
+  
+  const response = await fetch(`${API_URL}/api/cats`);
+
+  const data = await response.json();
+
+  if (!response.ok) {
+    throw new Error(
+      data.message || "Error fetching cats"
+    );
+  }
+
+  return data.cats;
 };
