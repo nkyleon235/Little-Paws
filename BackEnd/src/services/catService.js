@@ -1,5 +1,5 @@
-const { query } = require("../app");
 const pool = require("../config/database");
+const { query } = require("../app");
 
 // Obtener todos los gatitos disponibles
 const getAllCats = async () => {
