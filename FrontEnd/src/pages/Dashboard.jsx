@@ -26,10 +26,10 @@ function MainPage() {
             } finally {
                 setLoading(false)
             }
-        }
+        };
 
         fetchCats()
-    }, [])
+    }, []);
 
     return (
         <div className='main-page'>
@@ -37,6 +37,7 @@ function MainPage() {
             <Navbar />
 
             <main className='main-content'>
+                
                 <section className='main-header'>
                     <h1>Find your little friend!</h1>
                 </section>

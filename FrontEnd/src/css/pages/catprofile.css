@@ -1,0 +1,161 @@
+.cat-profile-container {
+    min-height: 100vh;
+
+    padding: 40px 20px;
+
+    display: flex;
+    flex-direction: column;
+
+    justify-content: center;
+    align-items: center;
+
+    position: relative;
+}
+
+/* ***** Button ***** */
+
+.back-button {
+    background-color: var(--green);
+    color: white;
+
+    width: 45px;
+    height: 45px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    position: absolute;
+    top: 35px;
+    left: 40px;
+
+    border: none;
+    border-radius: 50%;
+
+    font-size: 28px;
+
+    cursor: pointer;
+}
+
+/* ***** Card principal ***** */
+
+.cat-profile-card {
+    background-color: rgba(0, 0, 0, 0.3);
+
+    width: 100%;
+    max-width: 1000px;
+    padding: 25px;
+
+    display: flex;
+    align-items: stretch;
+    gap: 30px;
+
+    border-radius: 25px;
+    overflow: hidden;
+}
+
+/* ***** Image ***** */
+
+.cat-profile-img {
+    flex: 1;
+    min-width: 0;
+
+    position: relative;
+}
+
+.cat-profile-img img {
+    width: 100%;
+    height: 100%;
+    min-height: 450px;
+
+    object-fit: cover;
+
+    border-radius: 20px;
+}
+
+.cat-profile-img .fav-button {
+    background-color: transparent;
+    color: white;
+
+    width: 42px;
+    height: 42px;
+    padding: 9px;
+
+    position: absolute;
+    top: 12px;
+    right: 12px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border: none;
+    border-radius: 50%;
+
+    cursor: pointer;
+
+    transition: color 0.2s ease, transform 0.2s ease;
+}
+
+.cat-profile-img .fav-button svg {
+    width: 25px;
+    height: 25px;
+    stroke-width: 2;
+}
+
+.cat-profile-img .fav-button.active {
+    color: #ff4d6d;
+}
+
+.cat-profile-img .fav-button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+/* ***** Info ***** */
+
+.cat-profile-info {
+    flex: 1;
+
+    padding: 15px 10px;
+
+    display: flex;
+    flex-direction: column;
+}
+
+.cat-profile-info h1 {
+    margin: 0 0 12px;
+    
+    font-size: 36px;
+}
+
+/* ***** Status ***** */
+
+.cat-status {
+    background-color: var(--gold);
+
+    padding: 7px 15px;
+
+    border-radius: 20px;
+
+    align-self: flex-start;
+
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+/* ***** Details ***** */
+
+.cat-details {
+    margin-top: 20px;
+}
+
+.cat-details p {
+    margin-bottom: 15px;
+
+    font-size: 15px;
+
+    line-height: 1.6;
+}
+

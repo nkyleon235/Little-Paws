@@ -46,7 +46,7 @@ function CatCard({ cat }) {
                     className='details-button'
                     onClick={() => navigate(`/cats/${cat.id}`)}
                 >
-                    Ver más
+                    Ver detalles
                 </button>
             </div>
         </section>
