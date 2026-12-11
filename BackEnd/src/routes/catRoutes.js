@@ -12,7 +12,7 @@ const { updateCat } = require("../services/catService");
 
 const router = express.Router();
 
-// Endpoint de gatitos disponibles
+// Endpoint gatitos disponibles
 router.get("/", getCats);
 
 // Endpoint gatito por su ID
