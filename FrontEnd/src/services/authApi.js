@@ -1,5 +1,4 @@
-const API_URL =
-  import.meta.env.VITE_API_URL || "http://localhost:3000";
+import { API_URL } from "./apiConfig";
 
 export const loginUser = async (email, password) => {
 
@@ -63,19 +62,4 @@ export const registerUser = async (name, email, password) => {
   }
 
   return data;
-};
-
-export const getCats = async () => {
-  
-  const response = await fetch(`${API_URL}/api/cats`);
-
-  const data = await response.json();
-
-  if (!response.ok) {
-    throw new Error(
-      data.message || "Error fetching cats"
-    );
-  }
-
-  return data.cats;
 };

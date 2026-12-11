@@ -2,7 +2,7 @@ import { useState } from 'react'
 import { useNavigate, Link } from 'react-router'
 
 import AuthLayout from '../components/AuthLayout'
-import { loginUser } from '../services/api'
+import { loginUser } from '../services/authApi'
 
 import '../css/components/auth.css'
 import '../css/pages/login.css'

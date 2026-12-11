@@ -3,7 +3,7 @@ import { useState, useEffect } from 'react'
 import Navbar from '../components/Navbar'
 import CatList from '../components/cats/CatList'
 
-import { getCats } from '../services/api'
+import { getCats } from '../services/catApi'
 
 import '../css/pages/dashboard.css'
 
