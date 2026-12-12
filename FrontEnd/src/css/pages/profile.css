@@ -1,0 +1,124 @@
+.profile-content {
+    padding: 30px 5%;
+}
+
+/* ***** Header ***** */
+.profile-header {
+    background-color: var(--gold);
+    
+    margin-bottom: 35px;
+    padding: 30px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    border-radius: 15px;
+}
+
+/* ***** Button ***** */
+
+.arrow-button {
+    background-color: var(--green);
+    color: white;
+
+    width: 45px;
+    height: 45px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    position: absolute;
+    top: 80px;
+    left: 20px;
+
+    border: none;
+    border-radius: 50%;
+
+    font-size: 28px;
+
+    cursor: pointer;
+}
+
+/* ***** Info ***** */
+
+.profile-info h1 {
+    color: var(--green);
+
+    margin-bottom: 15px;
+}
+
+.profile-info h2 {
+    margin-bottom: 5px;
+}
+
+/* ***** Counter ***** */
+
+.profile-counter {
+    background-color: var(--cream);
+
+    padding: 20px 35px;
+
+    text-align: center;
+    
+    border-radius: 12px;
+}
+
+.profile-counter span {
+    color: var(--green);
+
+    font-size: 2rem;
+    font-weight: bold;
+}
+
+.profile-counter p {
+    color: var(--green);
+
+    margin-top: 5px;
+}
+
+/* ***** Favorites ***** */
+
+.profile-favs h2 {
+    margin-bottom: 25px;
+}
+
+/* ***** Items ***** */
+
+.fav-card-item {
+    min-width: 0;
+
+    display: flex;
+    flex-direction: column;
+}
+
+.fav-card-item .cat-card {
+    height: 100%;
+}
+
+.fav-date {
+    color: #777;
+
+    margin-top: 10px;
+    margin-bottom: 20px;
+    padding: 10px;
+
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    gap: 7px;
+}
+
+.empty-favs {
+    text-align: center;
+    padding: 40px 15px;
+    color: #777;
+}
+
+.profile-error {
+    color: #c0392b;
+    margin-bottom: 15px;
+}

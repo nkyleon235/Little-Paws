@@ -53,7 +53,7 @@ function CatProfile() {
         const user = JSON.parse(localStorage.getItem("user"));
 
         if (!user) {
-            navigate("/login");
+            navigate(-1);
             return;
         }
 

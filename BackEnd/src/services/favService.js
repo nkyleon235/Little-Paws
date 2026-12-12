@@ -4,7 +4,8 @@ const pool = require("../config/database");
 const getUserFav = async (userId) => {
     const query = `
         SELECT
-            cats.*
+            cats.*,
+            favorites.created_at AS favorite_date
         FROM favorites
         JOIN cats
             ON favorites.cat_id = cats.id

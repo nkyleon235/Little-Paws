@@ -5,6 +5,7 @@ import Login from "./pages/Login"
 import Signup from "./pages/Signup"
 import MainPage from "./pages/Dashboard"
 import CatProfile from "./pages/CatProfile"
+import Profile from "./pages/Profile"
 
 function App() {
 
@@ -16,6 +17,7 @@ function App() {
         <Route path="/signup" element={<Signup />} />
         <Route path="/home" element={<MainPage />} />
         <Route path="/cats/:id" element={<CatProfile />} />
+        <Route path="/profile" element={<Profile />}/>
       </Routes>
     </div>
   )

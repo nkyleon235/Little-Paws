@@ -1,10 +1,28 @@
-import {Search, UserRound, X} from 'lucide-react'
+import {Search, UserRound, X, Power} from 'lucide-react'
 import { useState } from 'react'
+import { useNavigate, useLocation } from 'react-router'
 
 import '../css/components/navbar.css'
 
 function Navbar({ searchTerm, onSearchChange }) {
     const [showSearch, setShowSearch] = useState(false)
+
+    const navigate = useNavigate()
+    const location = useLocation()
+
+    const isProfile = location.pathname === "/profile"
+
+    const handleProfile = () => {
+
+        if (isProfile) {
+            localStorage.removeItem("user")
+            navigate("/login")
+
+        } else {
+            navigate("/profile")
+
+        }
+    }
 
     return (
         <nav className='navbar'>
@@ -33,8 +51,12 @@ function Navbar({ searchTerm, onSearchChange }) {
                     {showSearch ? <X /> : <Search />}
                 </button>
 
-                <button className='navbar-button' aria-label='Mi perfil'>
-                    <UserRound />
+                <button 
+                    className='navbar-button' 
+                    aria-label={isProfile ? 'Cerrar sesión' : 'Mi perfil'}
+                    onClick={handleProfile}
+                >
+                    {isProfile ? <Power /> : <UserRound />}
                 </button>
             </div>
         </nav>

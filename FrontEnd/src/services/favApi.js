@@ -1,6 +1,8 @@
 import { API_URL } from "./apiConfig";
 
 export const getFav = async (userId) => {
+
+  console.log("ID recibido en getFav:", userId)
   
   const response = await fetch(
     `${API_URL}/api/favorites/${userId}`
