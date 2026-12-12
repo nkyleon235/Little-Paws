@@ -1,4 +1,4 @@
-import { CalendarDays, ArrowLeft } from "lucide-react";
+import { CalendarDays } from "lucide-react";
 import { useState, useEffect } from "react";
 import { useNavigate } from "react-router";
 
