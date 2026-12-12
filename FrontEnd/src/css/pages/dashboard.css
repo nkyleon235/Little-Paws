@@ -26,13 +26,43 @@
 
 /* ***** Cat Filters ***** */
 
-.cat-fliters {
-    background-color: var(--cream);
+.cat-filters {
+    background-color: var(--orange);
 
-    margin-bottom: 30px;
-    padding: 20px;
+    width: fit-content;
+    margin: 0 auto 25px;
+    padding: 12px 20px;
 
-    border-radius: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 25px;
+
+    border-radius: 12px;
+}
+
+.filter-group {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 4px;
+}
+
+.filter-group label {
+    color: var(--wine);
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+.filter-group select {
+    padding: 8px 12px;
+
+    border: 1px solid #ccc;
+    border-radius: 8px;
+
+    font-size: 0.9rem;
+    
+    cursor: pointer;
 }
 
 /* ***** Cat List ***** */

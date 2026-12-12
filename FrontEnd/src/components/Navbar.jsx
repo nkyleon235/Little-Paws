@@ -3,7 +3,7 @@ import { useState } from 'react'
 
 import '../css/components/navbar.css'
 
-function Navbar() {
+function Navbar({ searchTerm, onSearchChange }) {
     const [showSearch, setShowSearch] = useState(false)
 
     return (
@@ -18,7 +18,9 @@ function Navbar() {
                         <input
                             type='text'
                             placeholder='Buscar...'
-                            className='search-input'                    
+                            className='search-input' 
+                            value={searchTerm}
+                            onChange={(e) => onSearchChange(e.target.value)}                   
                         />
                     </div>   
                 )}
